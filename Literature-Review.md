@@ -57,6 +57,11 @@ What makes things even more complicated are the differences among the actual pla
 In the past few years, gamification has emerged as a trend within the business and marketing sectors, and has recently gained the notice of academics, educators, and practitioners from a variety of domains. Even so, gamification is not a new concept, having roots in marketing endeavors, such as points cards and rewards memberships, educational structures, most notably scholastic levels, grades, and degrees, and workplace productivity [8].
 
 
+https://drive.google.com/open?id=14KCAAwoxLu0v0ruo9h3dyP-8_YqMsxjf (click for table)
+
+Table 1. Comparison between parallel concepts related to changing attitude and behavior [9].
+
+
 
 ## 3.5	Data Analysis
 Data analysis is a process of inspecting, cleansing, transforming, and modeling data with the goal of discovering useful information, informing conclusions, and supporting decision-making. Data analysis has multiple facets and approaches, encompassing diverse techniques under a variety of names, while being used in different business, science, and social science domains [10].
@@ -68,12 +73,19 @@ Analysis refers to breaking a whole into its separate components for individual 
 There are several phases that can be distinguished, described below. The phases are iterative, in that feedback from later phases may result in additional work in earlier phases [10].
  
 ▪ Data requirements
+
 ▪ Data collection
+
 ▪ Data processing
+
 ▪ Data cleaning
+
 ▪ Exploratory data analysis
+
 ▪ Modeling and algorithms
+
 ▪ Data product
+
 
  
 ## 3.6	Machine Learning
@@ -105,17 +117,29 @@ On such a project as we are dealing, just a single scope on a specific matter is
 # References
 
 [1] Jambeck, J.R., Geyer, R., Wilcox, C., Siegler, T.R., Perryman, M., Andrady, A., Narayan, R. and Law, K.L., 2015. Plastic waste inputs from land into the ocean. Science, 347(6223), pp.768-771.
+
 [2] Gundupalli, S.P., Hait, S. and Thakur, A., 2017. A review on automated sorting of source-separated municipal solid waste for recycling. Waste management, 60, pp.56-74.
+
 [3] Reverse vending machines for collecting drink containers for recycling [Online]. Available: https://www.tomra.com/en/collection/reverse-vending [Accessed 03 November 2018].
+
 [4] About Reverse Vending [Online]. Available: https://www.tomra.com/en/collection/reverse-vending/about-reverse-vending [Accessed 03 November 2018].
+
 [5] Internet of Things (IoT) [Online]. Available: https://internetofthingsagenda.techtarget.com/definition/Internet-of-Things-IoT [Accessed 15 October 2018].
+
 [6] An Overview on Image Processing Techniques [Online]. Available: http://www.rroij.com/open-access/an-overview-on-image-processing-techniques.php?aid=47175 [Accessed 25 October 2018].
+
 [7] Charland, A. and Leroux, B., 2011. Mobile application development: web vs. native. Queue, 9(4), p.20.
+
 [8] Seaborn, K. and Fels, D.I., 2015. Gamification in theory and action: A survey. International Journal of human-computer studies, 74, pp.14-31.
+
 [9] Hamari, J. and Koivisto, J., 2013, June. Social Motivations To Use Gamification: An Empirical Study Of Gamifying Exercise. In ECIS (Vol. 105).
+
 [10] Data analysis [Online]. Available: https://en.wikipedia.org/wiki/Data_analysis [Accessed 25 October 2018].
+
 [11] What is Machine Learning? A definition [Online]. Available: https://www.expertsystem.com/machine-learning-definition/ [Accessed 01 November 2018].
+
 [12] What is a Raspberry Pi? [Online]. Available: https://opensource.com/resources/raspberry-pi [Accessed 25 October 2018].
+
 [13] Briand, D., Oprea, A., Courbat, J. and Bârsan, N., 2011. Making environmental sensors on plastic foil. Materials Today, 14(9), pp.416-423.
 
 
