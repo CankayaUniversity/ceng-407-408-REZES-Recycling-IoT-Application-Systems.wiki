@@ -1,13 +1,18 @@
-A Review of the Computer Science Literature Relating to Recycling Machine Systems
-Sezer Uğuz [1], Rahan Eski [2], Çağlar Koçak [3] and Burhan Ünalp [4]
+**A Review of the Computer Science Literature Relating to Recycling Machine Systems**
 
-[1] c1511213@cankaya.edu.tr
-[2] c1511415@cankaya.edu.tr
-[3] c1711406@cankaya.edu.tr
-[4] c1611208@cankaya.edu.tr
+> Sezer Uğuz [1], Rahan Eski [2], Çağlar Koçak [3] and Burhan Ünalp [4]
 
-Faculty of Engineering, Department of Computer Engineering, Çankaya University
-Nov 07, 2018
+> [1] c1511213@cankaya.edu.tr
+
+> [2] c1511415@cankaya.edu.tr
+
+> [3] c1711406@cankaya.edu.tr
+
+> [4] c1611208@cankaya.edu.tr
+
+> Faculty of Engineering, Department of Computer Engineering, Çankaya University
+
+> Nov 07, 2018
 
 # Abstract
 
