@@ -57,8 +57,7 @@ What makes things even more complicated are the differences among the actual pla
 In the past few years, gamification has emerged as a trend within the business and marketing sectors, and has recently gained the notice of academics, educators, and practitioners from a variety of domains. Even so, gamification is not a new concept, having roots in marketing endeavors, such as points cards and rewards memberships, educational structures, most notably scholastic levels, grades, and degrees, and workplace productivity [8].
 
 
-https://drive.google.com/open?id=14KCAAwoxLu0v0ruo9h3dyP-8_YqMsxjf (click for table)
-
+![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/table.JPG)
 Table 1. Comparison between parallel concepts related to changing attitude and behavior [9].
 
 
