@@ -1,3 +1,18 @@
+**REZES Recycling IoT Application Systems - SRS**
+
+> Sezer Uğuz - 201511213
+
+> Rahan Eski - 201511415
+
+> Çağlar Koçak - 201711406
+
+> Burhan Ünalp - 201611208
+
+
+> Nov 23, 2018
+
+
+
 ### Table of Contents
 
 ### [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#1introduction)
