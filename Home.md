@@ -5,7 +5,7 @@ Welcome to the ceng-407-408-REZES-Recycling-IoT-Application-Systems wiki!
 * [Project Work Plan](https://drive.google.com/open?id=16V69fcIyipOsbiw6kHWmBt0X37Cw6BjJ1eOqcI97M2A) 
 * Literature Review
 * Software Requirements Specification **(SRS)**
-* Website (tba)
+* <a href="https://rezes.net" rel="nofollow"> Website</a>
 * Software Design Document **(SDD)** (tba)
 * Project Report PDF (tba)
 * Project Presentation PDF (tba)
