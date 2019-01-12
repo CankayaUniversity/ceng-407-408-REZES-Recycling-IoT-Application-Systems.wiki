@@ -7,8 +7,8 @@ Welcome to the ceng-407-408-REZES-Recycling-IoT-Application-Systems wiki!
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS)
 * <a href="https://www.rezes.net" rel="nofollow"> Website</a>
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SDD)
-* [Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/REZES%20-%20Project%20Report%2007.01.2019_v1.pdf)
-* Project Presentation PDF (tba)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/REZES%20-%20Project%20Report%2007.01.2019_v1.pdf)
+* Project Presentation (tba)
 * Test Plan (tba)
 * User Manual / Installation Guide (tba)
 * Project Poster (tba)
