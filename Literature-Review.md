@@ -14,6 +14,40 @@
 
 > Nov 07, 2018
 
+### Table of Contents
+
+### [Abstract](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#abstract)
+
+### [1 Introduction](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#1introduction)
+
+### [2 Today’s Recycling Machine](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#2todays-recycling-machine)
+
+### [3 Computer Science in Recycling](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#3computer-science-in-recycling)
+
+[3.1 IoT (Internet of Things)](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#31iot-internet-of-things)
+
+[3.2 Image Processing](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#32image-processing)
+
+[3.3 Mobile Application](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#33mobile-application)
+
+[3.4 Gamification](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#34gamification)
+
+[3.5 Data Analysis](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#35data-analysis)
+
+[3.5.1 The Process Of Data Analysis](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#351-the-process-of-data-analysis)
+
+[3.6 Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#36machine-learning)
+
+[3.7 Raspberry Pi](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#37raspberry-pi)
+
+[3.8 Sensors](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#38sensors)
+
+### [4 Future Work](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#4future-work)
+
+### [5 Conclusion](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#5conclusion)
+
+### [References](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/Literature-Review#references)
+
 # Abstract
 
 Environmental pollution is a global issue caused directly by mankind. Almost every inorganic materials are in a problematic situation for natural recycling. The nature itself cannot easily dispose inorganic materials. Preventing such a cause can only be made of increasing awareness on recycling. REZES project will prevent environmental pollution and provide added value by recycling metal, plastic and glass using IoT (Internet of Things) Technologies, Image Processing, analyzing Big Data and implementing Gamification ideas. In an extensive scope, there will be a user login on a mobile application where users can login by a QR code, a microprocessor (Raspberry Pi-3), a mini LED display screen, Camera Modules and sensors. Combining all these parts will produce an automated  recycling system where the garbage will be converted into reusable materials. In this paper there will be a broad research on Recycling, IoT, Microprocessors and Sensors and the survey will conclude with the summaries of every scanned article.
