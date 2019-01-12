@@ -15,77 +15,80 @@
 
 ### Table of Contents
 
-### [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#1introduction)
+### [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#1introduction)
 
-[1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#11-purpose)
+[1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#11-purpose)
 
-[1.2. Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#12-scope-of-project)
+[1.2. Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#12-scope-of-project)
 
-[1.3. Glossary](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#13-glossary)
+[1.3. Glossary](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#13-glossary)
 
-[1.4. References](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#14-references)
+[1.4. References](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#14-references)
 
-[1.5. Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#15-overview-of-the-document)
+[1.5. Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#15-overview-of-the-document)
 
-[2. OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#2-overall-description-1)
+### [2. OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#2-overall-description-1)
 
-[2.1. Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#21-product-perspective)
+[2.1. Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#21-product-perspective)
 
-[2.1.1. Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#211-development-methodology)
+[2.1.1. Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#211-development-methodology)
 
-[2.2. User Characteristic](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#22-user-characteristic)
+[2.2. User Characteristic](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#22-user-characteristic)
 
-[2.2.1. Participants](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#221-participants)
+[2.2.1. Participants](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#221-participants)
 
-[2.2.2. Admin](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#222-admin)
+[2.2.2. Admin](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#222-admin)
 
-[3. REQUIREMENTS SPECIFICATION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#3-requirements-specification)
+### [3. REQUIREMENTS SPECIFICATION](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#3-requirements-specification)
 
-[3.1. External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#31-external-interface-requirements)
+[3.1. External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#31-external-interface-requirements)
 
-[3.1.1. User interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#311-user-interfaces)
+[3.1.1. User interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#311-user-interfaces)
 
 [3.1.2. Hardware interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#312-hardware-interfaces)
 
-[3.1.3. Software interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#313-software-interfaces)
+[3.1.3. Software interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#313-software-interfaces)
 
-[3.1.4. Communication interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#314-communication-interfaces)
+[3.1.4. Communication interfaces](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#314-communication-interfaces)
 
-[3.1.5. Memory constraints](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#315-memory-constraints)
+[3.1.5. Memory constraints](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#315-memory-constraints)
 
-[3.1.6. Site adaption requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#316-site-adaption-requirements)
+[3.1.6. Site adaption requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#316-site-adaption-requirements)
 
-[3.2. User characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#32-user-characteristics)
+[3.2. User characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#32-user-characteristics)
 
-[3.2.1. End-User characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#321-end-user-characteristics)
+[3.2.1. End-User characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#321-end-user-characteristics)
 
-[3.2.2. Support team characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#322-support-team-characteristics)
+[3.2.2. Support team characteristics](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#322-support-team-characteristics)
 
-[3.3. Constraints](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#33constraints)
+[3.3. Constraints](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#33constraints)
 
-[3.4. Functional requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#34-functional-requirements)
+[3.4. Functional requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#34-functional-requirements)
 
-[3.4.1. Use-Cases](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#341-use-cases)
+[3.4.1. Use-Cases](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#341-use-cases)
 
-[3.4.1.1. Login Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#3411-login-page-use-case)
+[3.4.1.1. Login Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#3411-login-page-use-case)
 
-[3.4.1.2. Home Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#3412-home-page-use-case)
+[3.4.1.2. Home Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#3412-home-page-use-case)
 
-[3.4.1.3. Admin Home Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#3413-admin-home-page-use-case)
+[3.4.1.3. Admin Home Page Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#3413-admin-home-page-use-case)
 
-[3.4.1.4. Recycling Process Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#3414-recycling-process-use-case)
+[3.4.1.4. Recycling Process Use Case](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#3414-recycling-process-use-case)
 
-[3.5. Non-Functional requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#35-non-functional-requirements)
+[3.5. Non-Functional requirements](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#35-non-functional-requirements)
 
-[3.5.1. Availability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#351-availability)
+[3.5.1. Availability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#351-availability)
 
-[3.5.2. Performance](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#352-performance)
+[3.5.2. Performance](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#352-performance)
 
-[3.5.3. Usability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#353-usability)
+[3.5.3. Usability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#353-usability)
 
-[3.5.4. Adaptability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#354-adaptability)
+[3.5.4. Adaptability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#354-adaptability)
 
-[3.5.5. Scalability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/_new?wiki%5Bname%5D=_Sidebar#355-scalability)
+[3.5.5. Scalability](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#355-scalability)
+
+### [4. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/wiki/SRS/#4-references)
+
 
 
 # 1. INTRODUCTION
@@ -164,13 +167,6 @@ It is aimed to increase the motivation of users by adapting gamification items i
 </tr>
 </table>`
 
-## 1.4. References 
-[1] Internet of Things (IoT) [Online]. Available: https://internetofthingsagenda.techtarget.com/definition/Internet-of-Things-IoT [Accessed 10 November 2018].
-
-[2] Image Processing [Online]. Available: https://sisu.ut.ee/imageprocessing/book/1 [Accessed 10 November 2018].
-
-[3] Database [Online]. Available: https://en.wikipedia.org/wiki/Database [Accessed 10 November 2018].
-
 ## 1.5. Overview of the Document
 The second part of the document describes functionalities of the REZES Recycling IoT Application Systems. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter. Requirement Specification chapter is written for software developers and details of the functionality of the project are described in technical terms.
 
@@ -181,10 +177,11 @@ REZES is a recycling machine project that want to decrease environmental polluti
 REZES project will prevent environmental pollution and provide added value by recycling metal, plastic and glass using IoT (Internet of Things) Technologies, Image Processing, Big Data Analysis and Gamification.
  
 ### 2.1.1. Development Methodology 
-For developing the project, we have planned to use Incremental and Iterative Development which are the agile software development methodology. We will start incremental development as there are more than one component related to the software. We will perform the tests after the software components are ready. We will continue iterative development after the tests.
 
-An iterative process is one that makes progress through successive refinement. A development team takes a first cut at a system, knowing it is incomplete or weak in some (perhaps many) areas. The team then iteratively refines those areas until the product is satisfactory. With each iteration, the software is improved through the addition of greater detail. For example, in a first iteration, an user account screen might be coded to support only the simplest type of search. The second iteration might add additional information about user behavior. Finally, a third iteration may add error handling.
-An incremental process is one in which software is built and delivered in pieces. Each piece, or increment, represents a complete subset of functionality. The increment may be either small or large, perhaps ranging from just a system’s login screen on the small end, to a highly flexible set of data management screens. Each increment is fully coded and tested, and the common expectation is that the work of an iteration will not need to be revisited. By taking into consideration of these facts, these are the most suitable methods for the our project.
+For developing the project, we have planned to use Kanban methodology. Because Kanban methodology supports incremental development [4]. We will start incremental development as there are more than one component related to the software. We will perform the tests after the software components are ready.
+
+An incremental process is one in which software is built and delivered in pieces. Each piece, or increment, represents a complete subset of functionality. The increment may be either small or large, perhaps ranging from just a system’s login screen on the small end, to a highly flexible set of data management screens. Each increment will be fully coded and tested, and the common expectation is that the work of an iteration will not need to be revisited. By taking into consideration of these facts, these are the most suitable methods for our project.
+
 
 ## 2.2. User Characteristic
 
@@ -265,7 +262,7 @@ On the general design part of the machine, designs should be kept as small as it
 ### 3.4.1. Use-Cases
 ### 3.4.1.1. Login Page Use Case
 
-![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_2.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_1.jpg)
 
 Figure 1: Login Page Use Case Diagram
 **Actors:** Admin, User
@@ -281,7 +278,7 @@ Figure 1 shows the possible interactions for a user and an admin. Users are able
 
 ### 3.4.1.2. Home Page Use Case
 
-![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_3.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_2.jpg)
 
 Figure 2: Home Page Use Case Diagram
 
@@ -317,7 +314,7 @@ Also, the options menu is available to modify settings.
 
 ### 3.4.1.3. Admin Home Page Use Case
 
-![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_4.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_3.jpg)
 
 Figure 3: Admin Home Page Use Case Diagram
 
@@ -339,7 +336,7 @@ Figure 3: Admin Home Page Use Case Diagram
 
 ### 3.4.1.4. Recycling Process Use Case
 
-![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_5.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/src/images/srs_4.jpg)
 
 ### Figure 4: Recycling Process Use Case Diagram
 
@@ -392,4 +389,13 @@ Figure 3: Admin Home Page Use Case Diagram
 ● Easy reading brings easy change
 
 ### 3.5.5. Scalability
-● Since data transfer sizes are not significant, system could be used by crowded populations without any problems. 
+● Since data transfer sizes are not significant, system could be used by crowded populations without any problems.
+
+# 4. References 
+[1] Internet of Things (IoT) [Online]. Available: https://internetofthingsagenda.techtarget.com/definition/Internet-of-Things-IoT [Accessed 10 November 2018].
+
+[2] Image Processing [Online]. Available: https://sisu.ut.ee/imageprocessing/book/1 [Accessed 10 November 2018].
+
+[3] Database [Online]. Available: https://en.wikipedia.org/wiki/Database [Accessed 10 November 2018].
+
+[4] What is Agile Kanban Methodology? [Online]. https://www.inflectra.com/methodologies/kanban.aspx [Accessed 10 November 2018].
