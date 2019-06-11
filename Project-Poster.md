@@ -1,1 +1,1 @@
-Coming Soon!
+![REZES - Project Poster](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/REZES%20Project%20Poster.jpg)
