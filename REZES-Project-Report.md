@@ -1,0 +1,1 @@
+[REZES Project Report](https://github.com/CankayaUniversity/ceng-407-408-REZES-Recycling-IoT-Application-Systems/blob/master/REZES%20-%20Project%20Report%2010.06.2019.pdf)
