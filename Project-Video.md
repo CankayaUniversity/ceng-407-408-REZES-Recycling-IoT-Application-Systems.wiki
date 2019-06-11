@@ -1,1 +1,1 @@
-[Project Demo - Video](https://youtu.be/ZMHdqIxKdss)
+[REZES Project Demo (Video)](https://youtu.be/ZMHdqIxKdss)
